@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/Dersler/">
+    <Project Path="Dersler/06-csharp-ders-1/Ders 1/Ders 1.csproj" />
+    <Project Path="Dersler/07-csharp-reqemler-cemi/Test/Test.csproj" />
+  </Folder>
+  <Folder Name="/Ev-Tapsiriglari/">
+    <Project Path="Ev-Tapsiriglari/Ev-Tapsirigi-2/Ev Tapsirigi 2/Ev Tapsirigi 2.csproj" />
+    <Project Path="Ev-Tapsiriglari/Ev-Tapsirigi-Array/Ev Tapsirigi Array/Ev Tapsirigi Array.csproj" />
+  </Folder>
+</Solution>
